@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>复旦大学附属中山医院</title>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="assets/styles.css">
+  </head>
+  <body>
+    <svg aria-hidden="true" class="svg-sprite">
+      <symbol id="icon-hospital" viewBox="0 0 64 64">
+        <path d="M13 54V17c0-3 2-5 5-5h16c3 0 5 2 5 5v37" />
+        <path d="M39 26h10c3 0 5 2 5 5v23" />
+        <path d="M22 25h8M26 21v8M46 36h2M46 44h2" />
+        <path d="M7 54h50" />
+      </symbol>
+      <symbol id="icon-pay" viewBox="0 0 64 64">
+        <path d="M20 17h24c3 0 5 2 5 5v27c0 3-2 5-5 5H20c-3 0-5-2-5-5V22c0-3 2-5 5-5Z" />
+        <path d="M23 10h18M22 31h20M32 29v16M25 24l7 7 7-7" />
+      </symbol>
+      <symbol id="icon-clinic" viewBox="0 0 64 64">
+        <path d="M20 14h24c3 0 5 2 5 5v24c0 3-2 5-5 5H20c-3 0-5-2-5-5V19c0-3 2-5 5-5Z" />
+        <path d="M25 31h14M32 24v14M22 54h20" />
+      </symbol>
+      <symbol id="icon-report" viewBox="0 0 64 64">
+        <path d="M20 9h22l10 10v32c0 3-2 5-5 5H20c-3 0-5-2-5-5V14c0-3 2-5 5-5Z" />
+        <path d="M41 10v11h11M25 29h15M25 38h9" />
+        <circle cx="43" cy="43" r="8" />
+        <path d="m49 49 6 6" />
+      </symbol>
+      <symbol id="icon-number" viewBox="0 0 64 64">
+        <path d="M15 16h34c4 0 7 3 7 7v4H8v-4c0-4 3-7 7-7Z" />
+        <path d="M14 27v22c0 4 3 7 7 7h22c4 0 7-3 7-7V27" />
+        <path d="M25 38h14M25 47h14" />
+      </symbol>
+      <symbol id="icon-record" viewBox="0 0 64 64">
+        <path d="M16 12h28c3 0 5 2 5 5v30c0 3-2 5-5 5H16c-3 0-5-2-5-5V17c0-3 2-5 5-5Z" />
+        <path d="M49 22h4c2 0 4 2 4 4v22c0 2-2 4-4 4h-4M22 27h16M22 38h10" />
+      </symbol>
+      <symbol id="icon-appointment" viewBox="0 0 64 64">
+        <path d="M17 11h26c3 0 5 2 5 5v35c0 3-2 5-5 5H17c-3 0-5-2-5-5V16c0-3 2-5 5-5Z" />
+        <path d="M23 24h15M23 34h10" />
+        <circle cx="45" cy="44" r="9" />
+        <path d="M45 39v6l4 3" />
+      </symbol>
+      <symbol id="icon-global" viewBox="0 0 64 64">
+        <path d="M18 10h27c3 0 5 2 5 5v34c0 3-2 5-5 5H18c-3 0-5-2-5-5V15c0-3 2-5 5-5Z" />
+        <path d="M24 27h16M29 20h16" />
+        <circle cx="42" cy="42" r="9" />
+        <path d="M33 42h18M42 33c4 4 4 14 0 18M42 33c-4 4-4 14 0 18" />
+      </symbol>
+      <symbol id="icon-stethoscope" viewBox="0 0 64 64">
+        <path d="M19 12v19c0 8 6 14 14 14s14-6 14-14V12" />
+        <path d="M14 12h10M42 12h10M33 45v4c0 5 4 9 9 9s9-4 9-9v-4" />
+        <circle cx="51" cy="41" r="4" />
+      </symbol>
+      <symbol id="icon-home" viewBox="0 0 64 64">
+        <path d="M9 31 32 11l23 20v23c0 3-2 5-5 5H14c-3 0-5-2-5-5V31Z" />
+        <path d="M25 58V40h14v18M25 28h14M32 21v14" />
+      </symbol>
+      <symbol id="icon-message" viewBox="0 0 64 64">
+        <path d="M15 13h34c3 0 5 2 5 5v25c0 3-2 5-5 5H33l-12 8v-8h-6c-3 0-5-2-5-5V18c0-3 2-5 5-5Z" />
+        <path d="M24 28v8M40 28v8" />
+      </symbol>
+      <symbol id="icon-user" viewBox="0 0 64 64">
+        <circle cx="32" cy="23" r="11" />
+        <path d="M14 55c3-11 11-17 18-17s15 6 18 17" />
+      </symbol>
+    </svg>
+
+    <main class="phone-shell">
+      <header class="app-top" aria-label="小程序顶部">
+        <div class="mini-title">
+          <h1>复旦大学附属中山医院</h1>
+          <div class="capsule" aria-hidden="true">
+            <span class="dots">•••</span>
+            <span class="divider"></span>
+            <span class="circle-dot"></span>
+          </div>
+        </div>
+      </header>
+
+      <section class="hero">
+        <div class="hero-brand">
+          <div class="shield"><span>中</span></div>
+          <div>
+            <p>复旦大学附属</p>
+            <strong>中山医院</strong>
+            <small>ZHONGSHAN HOSPITAL</small>
+          </div>
+        </div>
+        <button class="elder-button" type="button" data-toast="长辈版暂未开放">
+          <span class="elder-avatars"><i></i><i></i></span>
+          <span>长辈版</span>
+        </button>
+        <nav class="hero-actions" aria-label="快捷服务">
+          <button class="hero-action" type="button" data-toast="预约挂号暂未开放">
+            <svg><use href="#icon-hospital"></use></svg>
+            <span>预约挂号</span>
+          </button>
+          <button class="hero-action" type="button" data-toast="门诊缴费暂未开放">
+            <svg><use href="#icon-pay"></use></svg>
+            <span>门诊缴费</span>
+          </button>
+          <button class="hero-action" type="button" data-toast="在线就诊暂未开放">
+            <svg><use href="#icon-clinic"></use></svg>
+            <span>在线就诊</span>
+          </button>
+        </nav>
+      </section>
+
+      <section class="identity-card" aria-label="就诊人信息">
+        <div class="identity-main">
+          <div class="avatar" aria-hidden="true">
+            <span></span>
+          </div>
+          <div class="identity-info">
+            <div class="patient-row">
+              <strong>陈云伟</strong>
+              <button type="button" data-toast="切换就诊人暂未开放">⇄ 切换就诊人</button>
+            </div>
+            <p>身份证：<span>3***************2</span></p>
+          </div>
+          <button class="qr-button" type="button" data-toast="二维码暂未开放" aria-label="点击出示二维码">
+            <span class="qr-grid"></span>
+            <strong>点击出示</strong>
+          </button>
+        </div>
+        <div class="identity-note">二维码可用于窗口取药、签到等身份识别</div>
+      </section>
+
+      <section class="notice" aria-label="公告">
+        <span class="speaker" aria-hidden="true"></span>
+        <strong>公告</strong>
+        <i></i>
+        <div class="notice-viewport" aria-label="公告内容">
+          <div class="notice-track">
+            <span>医保线上挂号功能已上线!</span>
+            <span aria-hidden="true">医保线上挂号功能已上线!</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="internet-banner" aria-label="互联网医院">
+        <div class="banner-copy">
+          <strong>互联网医院</strong>
+          <p>足不出户也能看病（仅限复诊）</p>
+        </div>
+        <button type="button" data-toast="互联网医院暂未开放">点击进入</button>
+        <div class="banner-tag">✓ 复查开单 | ✓ 复诊开药</div>
+        <div class="banner-art" aria-hidden="true">
+          <span></span><span></span><i></i>
+        </div>
+      </section>
+
+      <section class="service-panel">
+        <div class="service-tabs" role="tablist" aria-label="服务分类">
+          <button class="active" type="button">线下门诊</button>
+          <button type="button" data-toast="互联网门诊暂未开放">互联网门诊</button>
+          <button type="button" data-toast="住院服务暂未开放">住院服务</button>
+          <button type="button" data-toast="急诊服务暂未开放">急诊服务</button>
+        </div>
+
+        <div class="feature-grid" aria-label="线下门诊功能">
+          <button class="feature-tile" type="button" data-toast="预约挂号暂未开放">
+            <svg><use href="#icon-hospital"></use></svg>
+            <span>预约挂号</span>
+          </button>
+          <button class="feature-tile" type="button" data-toast="门诊缴费暂未开放">
+            <svg><use href="#icon-pay"></use></svg>
+            <span>门诊缴费</span>
+          </button>
+          <a class="feature-tile" href="reports.html" aria-label="报告查询">
+            <svg><use href="#icon-report"></use></svg>
+            <span>报告查询</span>
+          </a>
+          <button class="feature-tile" type="button" data-toast="排队叫号暂未开放">
+            <svg><use href="#icon-number"></use></svg>
+            <span>排队叫号</span>
+          </button>
+          <button class="feature-tile" type="button" data-toast="就诊记录暂未开放">
+            <svg><use href="#icon-record"></use></svg>
+            <span>就诊记录</span>
+          </button>
+          <button class="feature-tile" type="button" data-toast="我的预约暂未开放">
+            <svg><use href="#icon-appointment"></use></svg>
+            <span>我的预约</span>
+          </button>
+          <button class="feature-tile" type="button" data-toast="国际门诊部暂未开放">
+            <svg><use href="#icon-global"></use></svg>
+            <span>国际门诊部</span>
+          </button>
+          <button class="feature-tile" type="button" data-toast="佘山体检暂未开放">
+            <svg><use href="#icon-stethoscope"></use></svg>
+            <span>佘山体检</span>
+          </button>
+        </div>
+      </section>
+
+      <nav class="bottom-tabs" aria-label="底部导航">
+        <a class="bottom-tab active" href="index.html" aria-current="page">
+          <svg><use href="#icon-home"></use></svg>
+          <span>首页</span>
+        </a>
+        <button class="bottom-tab" type="button" data-toast="消息暂未开放">
+          <svg><use href="#icon-message"></use></svg>
+          <span>消息</span>
+        </button>
+        <button class="bottom-tab" type="button" data-toast="我的暂未开放">
+          <svg><use href="#icon-user"></use></svg>
+          <span>我的</span>
+        </button>
+      </nav>
+    </main>
+
+    <div class="toast" role="status" aria-live="polite"></div>
+    <script src="assets/app.js"></script>
+  </body>
+</html>

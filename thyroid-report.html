@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>甲状腺功能</title>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="assets/styles.css">
+  </head>
+  <body>
+    <main class="phone-shell thyroid-page">
+      <section class="chest-hero thyroid-hero" aria-label="甲状腺功能报告">
+        <div class="chest-heading">
+          <div>
+            <h1>甲状腺功能</h1>
+            <p>机构名称 复旦大学附属中山医院</p>
+          </div>
+          <div class="report-watermark" aria-hidden="true">
+            <span></span>
+          </div>
+        </div>
+
+        <section class="chest-info-card thyroid-info-card" aria-label="检验信息">
+          <h2>陈云伟 男 72岁</h2>
+          <dl>
+            <div>
+              <dt>采样时间</dt>
+              <dd>2026-04-11 11:33:38</dd>
+            </div>
+            <div>
+              <dt>接收时间</dt>
+              <dd>2026-04-11 11:51:58</dd>
+            </div>
+            <div>
+              <dt>报告时间</dt>
+              <dd>2026-04-11 15:12:31</dd>
+            </div>
+          </dl>
+        </section>
+
+        <section class="lab-result-card" aria-label="检验指标">
+          <header>
+            <span>检验指标:</span>
+            <span>总数： 8</span>
+            <span>结果</span>
+          </header>
+
+          <div class="lab-item">
+            <strong>游离三碘甲状腺原氨酸</strong>
+            <p>参考区间：3.1 -- 6.8 pmol/L</p>
+            <em>4.8</em>
+          </div>
+
+          <div class="lab-item">
+            <strong>游离甲状腺素</strong>
+            <p>参考区间：12.8 -- 21.3 pmol/L</p>
+            <em>14.5</em>
+          </div>
+
+          <div class="lab-item abnormal">
+            <strong>抗甲状腺球蛋白抗体</strong>
+            <p>参考区间：&lt;115 IU/mL</p>
+            <em>990.0 ↑</em>
+          </div>
+
+          <div class="lab-item abnormal">
+            <strong>甲状腺球蛋白</strong>
+            <p>参考区间：3.5 -- 77 ng/mL</p>
+            <em>0.85 ↓</em>
+          </div>
+
+          <div class="lab-item abnormal">
+            <strong>抗甲状腺过氧化物酶抗体</strong>
+            <p>参考区间：&lt;34 IU/mL</p>
+            <em>339.0 ↑</em>
+          </div>
+
+          <div class="lab-item abnormal">
+            <strong>超敏促甲状腺激素</strong>
+            <p>参考区间：0.27 -- 4.2 uIU/mL</p>
+            <em>4.510 ↑</em>
+          </div>
+
+          <div class="lab-item">
+            <strong>降钙素</strong>
+            <p>参考区间：0 -- 9.52 pg/mL</p>
+            <em>&lt;0.5</em>
+          </div>
+
+          <div class="lab-item">
+            <strong>促甲状腺激素受体抗体</strong>
+            <p>参考区间：&lt;1.75 IU/L</p>
+            <em>&lt;0.8</em>
+          </div>
+        </section>
+
+        <a class="floating-home thyroid-home" href="index.html" aria-label="返回首页">↩ 返回首页</a>
+        <p class="report-disclaimer">此报告仅作参考，以医院实际纸质为准</p>
+      </section>
+
+      <section class="consult-panel thyroid-consult" aria-label="报告咨询">
+        <p>对报告有疑问？立即找医生吧!</p>
+        <div class="consult-actions single">
+          <button type="button" data-toast="在线问诊暂未开放">✚ 在线问诊</button>
+        </div>
+      </section>
+    </main>
+    <div class="toast" role="status" aria-live="polite"></div>
+    <script src="assets/app.js"></script>
+  </body>
+</html>

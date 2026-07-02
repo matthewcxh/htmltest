@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>报告单列表</title>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="assets/styles.css">
+  </head>
+  <body>
+    <main class="phone-shell report-page">
+      <header class="app-top" aria-label="二级页面顶部">
+        <div class="report-titlebar">
+          <a class="back-link" href="index.html" aria-label="返回首页">‹</a>
+          <h1>报告单列表</h1>
+          <div class="capsule" aria-hidden="true">
+            <span class="dots">•••</span>
+            <span class="divider"></span>
+            <span class="circle-dot"></span>
+          </div>
+        </div>
+      </header>
+
+      <section class="report-notice" aria-label="报告查询提示">
+        <p>若目前查询到的报告没有您需要的数据的原因可能如下：</p>
+        <button type="button" data-toast="说明内容稍后补充">展开⌄</button>
+      </section>
+
+      <section class="report-patient" aria-label="当前就诊人">
+        <div class="avatar" aria-hidden="true"><span></span></div>
+        <strong>陈云伟</strong>
+        <button type="button" data-toast="切换就诊人暂未开放">切换›</button>
+      </section>
+
+      <section class="report-filter" aria-label="报告筛选">
+        <div class="report-tabs" role="tablist">
+          <button class="active" type="button">按报告时间</button>
+          <button type="button" data-toast="按就诊记录暂未开放">按就诊记录</button>
+        </div>
+        <button class="time-filter" type="button" data-toast="时间筛选暂未开放">近半年⌄</button>
+      </section>
+
+      <section class="report-list" aria-label="报告单列表">
+        <a class="report-card" href="thyroid-report.html" aria-label="打开甲状腺功能报告">
+          <span class="report-badge lab">检验</span>
+          <strong>甲状腺功能</strong>
+          <p><span>检查时间：</span>2026-04-11 11:33:38</p>
+        </a>
+
+        <a class="report-card" href="chest-report.html" aria-label="打开胸部正位报告">
+          <span class="report-badge exam">检查</span>
+          <strong>胸部正位</strong>
+          <p><span>报告时间：</span>2026-03-16 11:16:42</p>
+          <p><span>类别：</span>X</p>
+        </a>
+
+        <a class="report-card" href="手术标本检查报告.jpg" aria-label="打开手术标本检查报告（中标本）">
+          <span class="report-badge exam">检查</span>
+          <strong>手术标本检查与诊断（中标本）</strong>
+          <p><span>报告时间：</span>2026-02-25 18:57:10</p>
+          <p><span>类别：</span>病理</p>
+        </a>
+
+        <a class="report-card" href="病理诊断.png" aria-label="打开手术标本检查与诊断报告">
+          <span class="report-badge exam">检查</span>
+          <strong>手术标本检查与诊断</strong>
+          <p><span>报告时间：</span>2026-02-14 09:13:41</p>
+          <p><span>类别：</span>病理</p>
+        </a>
+
+        <a class="report-card" href="chest-report.html" aria-label="打开胸部正位报告">
+          <span class="report-badge exam">检查</span>
+          <strong>胸部正位</strong>
+          <p><span>报告时间：</span>2026-02-13 14:51:32</p>
+          <p><span>类别：</span>X</p>
+        </a>
+
+        <button class="report-card" type="button" data-toast="报告图片稍后接入">
+          <span class="report-badge lab">检验</span>
+          <strong>血常规</strong>
+          <p><span>检查时间：</span>2026-01-30 10:24:18</p>
+        </button>
+      </section>
+
+      <a class="floating-home" href="index.html" aria-label="返回首页">↩ 返回首页</a>
+    </main>
+    <div class="toast" role="status" aria-live="polite"></div>
+    <script src="assets/app.js"></script>
+  </body>
+</html>
